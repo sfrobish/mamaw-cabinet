@@ -1,0 +1,4 @@
+- Dimensions should be 32" w x 56" h x 18" d
+- Cabinet should have two interior shelves with variable height
+- Dual doors should open completely.
+- No drawer
