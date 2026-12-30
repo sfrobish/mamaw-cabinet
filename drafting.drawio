@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="hPV7EDXtahhQFD4URISg" name="Page-1">
-        <mxGraphModel dx="251" dy="144" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+        <mxGraphModel dx="622" dy="1156" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -100,26 +100,26 @@
                         <mxPoint x="480" y="170" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-        <mxCell id="left_leveler" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="174" y="715" width="12" height="5" as="geometry"/>
-        </mxCell>
-        <mxCell id="middle_leveler" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="314" y="715" width="12" height="5" as="geometry"/>
-        </mxCell>
-        <mxCell id="right_leveler" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="454" y="715" width="12" height="5" as="geometry"/>
-        </mxCell>
-                <mxCell id="left_door" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-                    <mxGeometry x="191.25" y="191.25" width="128.125" height="477.5" as="geometry"/>
+                <mxCell id="left_leveler" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="5" width="12" x="174" y="715" as="geometry"/>
                 </mxCell>
-                <mxCell id="left_door_edge_profile" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-                    <mxGeometry x="194.25" y="194.25" width="122.125" height="471.5" as="geometry"/>
+                <mxCell id="middle_leveler" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="5" width="12" x="314" y="715" as="geometry"/>
                 </mxCell>
-                <mxCell id="left_door_upper_opening" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-                    <mxGeometry x="216.25" y="216.25" width="78.125" height="201.25" as="geometry"/>
+                <mxCell id="right_leveler" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="5" width="12" x="454" y="715" as="geometry"/>
                 </mxCell>
-                <mxCell id="left_door_upper_panel" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-                    <mxGeometry x="224.375" y="224.375" width="61.875" height="185" as="geometry"/>
+                <mxCell id="left_door" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="477.5" width="128.125" x="191.25" y="191.25" as="geometry"/>
+                </mxCell>
+                <mxCell id="left_door_edge_profile" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="471.5" width="122.125" x="194.25" y="194.25" as="geometry"/>
+                </mxCell>
+                <mxCell id="left_door_upper_opening" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="201.25" width="78.125" x="216.25" y="216.25" as="geometry"/>
+                </mxCell>
+                <mxCell id="left_door_upper_panel" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="185" width="61.875" x="224.375" y="224.375" as="geometry"/>
                 </mxCell>
                 <mxCell id="left_door_upper_molding_miter_tl" edge="1" parent="1" style="endArrow=none;html=1;" value="">
                     <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -145,11 +145,11 @@
                         <mxPoint x="286.25" y="409.375" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="left_door_lower_opening" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-                    <mxGeometry x="216.25" y="442.5" width="78.125" height="201.25" as="geometry"/>
+                <mxCell id="left_door_lower_opening" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="201.25" width="78.125" x="216.25" y="442.5" as="geometry"/>
                 </mxCell>
-                <mxCell id="left_door_lower_panel" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-                    <mxGeometry x="224.375" y="450.625" width="61.875" height="185" as="geometry"/>
+                <mxCell id="left_door_lower_panel" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="185" width="61.875" x="224.375" y="450.625" as="geometry"/>
                 </mxCell>
                 <mxCell id="left_door_lower_molding_miter_tl" edge="1" parent="1" style="endArrow=none;html=1;" value="">
                     <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -211,17 +211,17 @@
                         <mxPoint x="294.375" y="668.75" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="right_door" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-                    <mxGeometry x="320.625" y="191.25" width="128.125" height="477.5" as="geometry"/>
+                <mxCell id="right_door" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="477.5" width="128.125" x="320.625" y="191.25" as="geometry"/>
                 </mxCell>
-                <mxCell id="right_door_edge_profile" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-                    <mxGeometry x="323.625" y="194.25" width="122.125" height="471.5" as="geometry"/>
+                <mxCell id="right_door_edge_profile" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="471.5" width="122.125" x="323.625" y="194.25" as="geometry"/>
                 </mxCell>
-                <mxCell id="right_door_upper_opening" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-                    <mxGeometry x="345.625" y="216.25" width="78.125" height="201.25" as="geometry"/>
+                <mxCell id="right_door_upper_opening" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="201.25" width="78.125" x="345.625" y="216.25" as="geometry"/>
                 </mxCell>
-                <mxCell id="right_door_upper_panel" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-                    <mxGeometry x="353.75" y="224.375" width="61.875" height="185" as="geometry"/>
+                <mxCell id="right_door_upper_panel" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="185" width="61.875" x="353.75" y="224.375" as="geometry"/>
                 </mxCell>
                 <mxCell id="right_door_upper_molding_miter_tl" edge="1" parent="1" style="endArrow=none;html=1;" value="">
                     <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -247,11 +247,11 @@
                         <mxPoint x="415.625" y="409.375" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="right_door_lower_opening" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-                    <mxGeometry x="345.625" y="442.5" width="78.125" height="201.25" as="geometry"/>
+                <mxCell id="right_door_lower_opening" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="201.25" width="78.125" x="345.625" y="442.5" as="geometry"/>
                 </mxCell>
-                <mxCell id="right_door_lower_panel" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" vertex="1" parent="1">
-                    <mxGeometry x="353.75" y="450.625" width="61.875" height="185" as="geometry"/>
+                <mxCell id="right_door_lower_panel" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+                    <mxGeometry height="185" width="61.875" x="353.75" y="450.625" as="geometry"/>
                 </mxCell>
                 <mxCell id="right_door_lower_molding_miter_tl" edge="1" parent="1" style="endArrow=none;html=1;" value="">
                     <mxGeometry height="50" relative="1" width="50" as="geometry">
