@@ -1,4 +1,13 @@
-- Dimensions should be 32" w x 56" h x 18" d
+- Overall dimensions should be 32" w x 56" h x 18" d
+- Top should be butcher block, 32" w x 18" d, with a 1" overhang on all sides
+- Cabinet below the top should be 30" w x 16" d
+- Bottom of the cabinet box should be 3" off the floor, carried by the four corner posts
+- Middle support foot at the front and at the back, for six feet in total
+- Each foot should have an adjustable screw-in leveler; the 3" includes the leveler
 - Cabinet should have two interior shelves with variable height
 - Dual doors should open completely.
+- Each door should be a frame with a middle cross member, giving two equal panels per door
+- Door construction should follow "panel door.png", except the frame corners are not mitered: 2 1/2" wide frame, flat panel set in a groove, 13/16" applied molding around each panel, and a profiled outer edge
+- Door side boards should run the full door height; the top, middle and bottom cross members tenon into them
+- Door gaps should be 1/8" all around and between the doors
 - No drawer
